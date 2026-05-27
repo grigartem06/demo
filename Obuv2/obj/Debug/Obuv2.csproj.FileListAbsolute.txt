@@ -1,0 +1,88 @@
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Obuv2.exe.config
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Obuv2.exe
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Obuv2.pdb
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\EntityFramework.dll
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\EntityFramework.xml
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2.csproj.AssemblyReference.cache
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\MainWindow.g.cs
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\AddEditProduct.g.cs
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\ProductsPage.g.cs
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\SignIn.g.cs
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\App.g.cs
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2_Content.g.cs
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2_MarkupCompile.cache
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2_MarkupCompile.lref
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\App.baml
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\MainWindow.baml
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\AddEditProduct.baml
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\ProductsPage.baml
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\SignIn.baml
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2.g.resources
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2.Properties.Resources.resources
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2.csproj.GenerateResource.cache
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2.csproj.Up2Date
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2.exe
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Obuv2.pdb
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\1.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\10.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\2.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\3.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\4.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\5.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\6.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\7.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\8.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\9.jpg
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\Icon.png
+C:\Users\1\source\repos\Obuv2\Obuv2\bin\Debug\Images\picture.png
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\OrdersPage.g.cs
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\OrdersPage.baml
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\AddEditOrderPage.g.cs
+C:\Users\1\source\repos\Obuv2\Obuv2\obj\Debug\Pages\AddEditOrderPage.baml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\1.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\10.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\2.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\3.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\4.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\5.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\6.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\7.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\8.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\9.jpg
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\Icon.png
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Images\picture.png
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Obuv2.exe.config
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Obuv2.exe
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\Obuv2.pdb
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\EntityFramework.dll
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\EntityFramework.xml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\MainWindow.g.cs
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\AddEditOrderPage.g.cs
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\AddEditProduct.g.cs
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\OrdersPage.g.cs
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\ProductsPage.g.cs
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\SignIn.g.cs
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\App.g.cs
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2_Content.g.cs
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2_MarkupCompile.cache
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2_MarkupCompile.lref
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\App.baml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\MainWindow.baml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\AddEditOrderPage.baml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\AddEditProduct.baml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\OrdersPage.baml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\ProductsPage.baml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Pages\SignIn.baml
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2.g.resources
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2.Properties.Resources.resources
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2.csproj.GenerateResource.cache
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2.csproj.Up2Date
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2.exe
+C:\Users\1\Desktop\Прил_ОЗ_КОД 09.02.07-2-2026-2\42исип2\Obuv2\Obuv2\obj\Debug\Obuv2.pdb

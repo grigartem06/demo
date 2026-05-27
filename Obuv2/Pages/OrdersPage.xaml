@@ -1,0 +1,49 @@
+﻿<Page x:Class="Obuv2.Pages.OrdersPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Obuv2.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="OrdersPage" FontFamily="Times New Roman" FontSize="24" Loaded="Page_Loaded">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="80"/>
+        </Grid.RowDefinitions>
+        <ListView Name="OrdersLV" HorizontalContentAlignment="Stretch">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Background="{Binding Background}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="3*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="160"/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <TextBlock Text="{Binding OrderID}" FontWeight="Bold" Margin="5"/>
+                            <TextBlock Text="{Binding Statuses.StatusTitle}" Margin="5"/>
+                            <TextBlock Text="{Binding PickUpPoints.PickUpPointTitle}" Margin="5"/>
+                            <TextBlock Text="{Binding OrderDate, StringFormat=\{0:dd.MM.yyyy\}}" Margin="5"/>
+                        </StackPanel>
+                        <TextBlock Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Text="{Binding OrderDeliveryDate, StringFormat=\{0:dd.MM.yyyy\}}"/>
+                        <StackPanel x:Name="AdminStack" Grid.Column="2" Visibility="Collapsed">
+                            <Button x:Name="EditBtn" Style="{StaticResource mainBtn}" Content="Изменить" Click="EditBtn_Click"/>
+                            <Button x:Name="DelBtn" Style="{StaticResource mainBtn}" Content="Удалить" Click="DelBtn_Click"/>
+                        </StackPanel>
+                    </Grid>
+                    <DataTemplate.Triggers>
+                        <DataTrigger Binding="{Binding CheckUser}" Value="True">
+                            <Setter TargetName="AdminStack" Property="Visibility" Value="Visible"/>
+                        </DataTrigger>
+                    </DataTemplate.Triggers>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+        <StackPanel Grid.Row="1">
+            <Button Name="AddBtn" Style="{StaticResource mainBtn}" Content="Добавить заказ" Width="auto" Click="AddBtn_Click" Visibility="Collapsed"/>
+        </StackPanel>
+    </Grid>
+</Page>

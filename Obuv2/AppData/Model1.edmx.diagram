@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="d0a4727b31424227981e6aa0bd069ef0" Name="Diagram1">
+        <EntityTypeShape EntityType="testT2Model.Categories" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.Manifacturers" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.OrderProducts" Width="1.5" PointX="5.25" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.Orders" Width="1.5" PointX="3" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.PickUpPoints" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.Products" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.Roles" Width="1.5" PointX="1.5" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.Statuses" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.Suppliers" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="testT2Model.Users" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
+        <AssociationConnector Association="testT2Model.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="testT2Model.FK_Products_Manifacturers" ManuallyRouted="false" />
+        <AssociationConnector Association="testT2Model.FK_OrderProducts_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="testT2Model.FK_OrderProducts_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="testT2Model.FK_Orders_PickUpPoints" ManuallyRouted="false" />
+        <AssociationConnector Association="testT2Model.FK_Orders_Statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="testT2Model.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="testT2Model.FK_Products_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="testT2Model.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

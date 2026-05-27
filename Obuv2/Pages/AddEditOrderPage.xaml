@@ -1,0 +1,37 @@
+﻿<Page x:Class="Obuv2.Pages.AddEditOrderPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Obuv2.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AddEditOrderPage" FontFamily="Times New Roman" FontSize="24">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="3*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Артикул: " HorizontalAlignment="Right" VerticalAlignment="Center"/>
+        <TextBlock Text="Статус: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="1"/>
+        <TextBlock Text="Пункт выдачи: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="2"/>
+        <TextBlock Text="Дата заказа: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="3"/>
+        <TextBlock Text="Дата доставки: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="4"/>
+
+        <TextBox Text="{Binding OrderID}" IsReadOnly="True" Grid.Column="1" Margin="5"/>
+        <ComboBox Name="StatusCmb" SelectedItem="{Binding Statuses}" DisplayMemberPath="StatusTitle" Grid.Row="1" Grid.Column="1" Margin="5"/>
+        <ComboBox Name="PickUpPointCmb" SelectedItem="{Binding PickUpPoints}" DisplayMemberPath="PickUpPointTitle" Grid.Row="2" Grid.Column="1" Margin="5"/>
+        <DatePicker  SelectedDate="{Binding OrderDate}" Grid.Row="3" Grid.Column="1" Margin="5"/>
+        <DatePicker  SelectedDate="{Binding OrderDeliveryDate}" Grid.Row="4" Grid.Column="1" Margin="5"/>
+        <Button Name="SaveBtn" Style="{StaticResource mainBtn}" Content="Сохранить" Click="SaveBtn_Click" Grid.Row="5" Grid.ColumnSpan="2" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Grid>
+</Page>

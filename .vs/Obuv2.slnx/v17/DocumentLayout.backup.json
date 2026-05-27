@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{152BFDE1-D571-405A-B50A-0A0990FD985B}|Obuv2\\Obuv2.csproj|c:\\users\\1\\desktop\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\obuv2\\obuv2\\pages\\addeditproduct.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{152BFDE1-D571-405A-B50A-0A0990FD985B}|Obuv2\\Obuv2.csproj|solutionrelative:obuv2\\pages\\addeditproduct.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152BFDE1-D571-405A-B50A-0A0990FD985B}|Obuv2\\Obuv2.csproj|c:\\users\\1\\desktop\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\obuv2\\obuv2\\pages\\productspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{152BFDE1-D571-405A-B50A-0A0990FD985B}|Obuv2\\Obuv2.csproj|solutionrelative:obuv2\\pages\\productspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152BFDE1-D571-405A-B50A-0A0990FD985B}|Obuv2\\Obuv2.csproj|c:\\users\\1\\desktop\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\obuv2\\obuv2\\appdata\\productspartial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152BFDE1-D571-405A-B50A-0A0990FD985B}|Obuv2\\Obuv2.csproj|solutionrelative:obuv2\\appdata\\productspartial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152BFDE1-D571-405A-B50A-0A0990FD985B}|Obuv2\\Obuv2.csproj|c:\\users\\1\\desktop\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\obuv2\\obuv2\\pages\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152BFDE1-D571-405A-B50A-0A0990FD985B}|Obuv2\\Obuv2.csproj|solutionrelative:obuv2\\pages\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsPartial.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\Obuv2\\AppData\\ProductsPartial.cs",
+              "RelativeDocumentMoniker": "Obuv2\\AppData\\ProductsPartial.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\Obuv2\\AppData\\ProductsPartial.cs",
+              "RelativeToolTip": "Obuv2\\AppData\\ProductsPartial.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T05:46:27.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\Obuv2\\Pages\\ProductsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Obuv2\\Pages\\ProductsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\Obuv2\\Pages\\ProductsPage.xaml.cs",
+              "RelativeToolTip": "Obuv2\\Pages\\ProductsPage.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T05:43:36.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\Obuv2\\Pages\\ProductsPage.xaml",
+              "RelativeDocumentMoniker": "Obuv2\\Pages\\ProductsPage.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\Obuv2\\Pages\\ProductsPage.xaml",
+              "RelativeToolTip": "Obuv2\\Pages\\ProductsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-28T05:43:35.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddEditProduct.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\Obuv2\\Pages\\AddEditProduct.xaml.cs",
+              "RelativeDocumentMoniker": "Obuv2\\Pages\\AddEditProduct.xaml.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-2\\42\u0438\u0441\u0438\u043F2\\Obuv2\\Obuv2\\Pages\\AddEditProduct.xaml.cs",
+              "RelativeToolTip": "Obuv2\\Pages\\AddEditProduct.xaml.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAkwEoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T05:33:35.192Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

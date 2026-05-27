@@ -1,0 +1,57 @@
+﻿<Page x:Class="Obuv2.Pages.AddEditProduct"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Obuv2.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="1000"
+      Title="AddEditProduct" FontFamily="Times New Roman" FontSize="24">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="3*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Фото: " HorizontalAlignment="Right" VerticalAlignment="Center"/>
+        <TextBlock Text="Наименование: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="1"/>
+        <TextBlock Text="Категория: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="2"/>
+        <TextBlock Text="Описание: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="3"/>
+        <TextBlock Text="Производитель: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="4"/>
+        <TextBlock Text="Поставщик: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="5"/>
+        <TextBlock Text="Цена: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="6"/>
+        <TextBlock Text="Ед. изм.: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="7"/>
+        <TextBlock Text="Количество на складе: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="8"/>
+        <TextBlock Text="Действующая скидка: " HorizontalAlignment="Right" VerticalAlignment="Center" Grid.Row="9"/>
+        <StackPanel Orientation="Horizontal" Grid.Column="1">
+            <Image x:Name="ProductImg" Source="{Binding ProductPhotoImage}" MaxWidth="100" Margin="5"/>
+            <Button x:Name="SelectImgBtn" Style="{StaticResource mainBtn}" Width="auto" Content="Обзор..." Click="SelectImgBtn_Click"/>
+            <Button x:Name="DelImgBtn" Style="{StaticResource mainBtn}" Width="auto" Content="X" Click="DelImgBtn_Click"/>
+        </StackPanel>
+        <TextBox Text="{Binding ProductTitle}" Grid.Row="1" Grid.Column="1" Margin="5"/>
+        <ComboBox Name="CategoryCmb" SelectedItem="{Binding Categories}" DisplayMemberPath="CategoryTitle" Grid.Row="2" Grid.Column="1" Margin="5"/>
+        <TextBox Text="{Binding ProductDescription}" Grid.Row="3" Grid.Column="1" Margin="5"/>
+        <ComboBox Name="ManifactureCmb" SelectedItem="{Binding Manifacturers}" DisplayMemberPath="ManifacturerTitle" Grid.Row="4" Grid.Column="1" Margin="5"/>
+        <ComboBox Name="SupplierCmb" SelectedItem="{Binding Suppliers}" DisplayMemberPath="SupplierTitle" Grid.Row="5" Grid.Column="1" Margin="5"/>
+        <TextBox Text="{Binding ProductCost}" Grid.Row="6" Grid.Column="1" Margin="5"/>
+        <TextBox Text="{Binding ProductUnit}" Grid.Row="7" Grid.Column="1" Margin="5"/>
+        <TextBox Text="{Binding ProductCountInStock}" Grid.Row="8" Grid.Column="1" Margin="5"/>
+        <TextBox Text="{Binding ProductDiscount}" Grid.Row="9" Grid.Column="1" Margin="5"/>
+        <StackPanel Orientation="Horizontal" Grid.Row="10" Grid.ColumnSpan="2" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button Name="SaveBtn" Style="{StaticResource mainBtn}" Content="Сохранить" Click="SaveBtn_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>
